@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d13">
+<title>Ammojaan’s Farewell — Department of Unreturned Affection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f6eee7;--muted:#b9a9a5;--gold:#d7b77c;--rose:#bd777d;--wine:#4b202e;--line:rgba(226,195,151,.22);--panel:rgba(255,249,242,.045)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#100b10;color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");z-index:5}
+.bg-glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% -10%,#5a2938 0,transparent 48%),radial-gradient(ellipse at 100% 80%,#39202b 0,transparent 35%)}
+.wrap{position:relative;width:min(100% - 32px,880px);margin:0 auto;padding:38px 0 70px}
+.masthead{text-align:center;padding:8px 0 30px}.seal{width:58px;height:58px;margin:0 auto 15px;border:1px solid rgba(215,183,124,.7);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:600 29px 'Playfair Display';box-shadow:0 0 0 6px rgba(215,183,124,.045)}
+.brand{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}.subbrand{margin-top:8px;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:#a99a9c}
+.document{border:1px solid var(--line);background:linear-gradient(150deg,rgba(255,255,255,.055),transparent 35%),linear-gradient(180deg,#21151d,#171017 72%);box-shadow:0 35px 100px rgba(0,0,0,.5);position:relative;overflow:hidden}
+.document:before{content:"";height:2px;display:block;background:linear-gradient(90deg,transparent,var(--rose),var(--gold),var(--rose),transparent)}
+.topline{display:flex;justify-content:space-between;gap:15px;padding:22px 34px;border-bottom:1px solid rgba(255,255,255,.08);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}.topline strong{color:var(--gold);font-weight:700}
+.hero{padding:66px 68px 42px}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);font-weight:700;margin-bottom:19px}.hero h1{font:500 clamp(42px,7vw,70px)/1.04 'Playfair Display',serif;letter-spacing:-1.5px;margin:0;max-width:700px}.hero h1 em{color:var(--gold);font-weight:500}.intro{font-size:14px;line-height:1.9;color:#c9bbba;max-width:590px;margin:25px 0 0}.stamp{display:inline-block;margin-top:28px;padding:10px 14px;border:1px solid rgba(189,119,125,.6);color:#e0a1a5;font-size:9px;letter-spacing:2px;text-transform:uppercase;transform:rotate(-2deg)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:0 68px 45px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stat{padding:22px 16px;text-align:center}.stat+ .stat{border-left:1px solid var(--line)}.stat b{display:block;font:500 30px 'Playfair Display';color:var(--gold)}.stat span{display:block;margin-top:6px;font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:var(--muted)}
+.section{padding:0 68px 48px}.section-label{font-size:9px;letter-spacing:2.8px;text-transform:uppercase;color:var(--rose);font-weight:700;margin-bottom:17px}.section h2{font:500 30px/1.2 'Playfair Display';margin:0 0 19px}.section p{font-size:13px;line-height:1.95;color:#c7b9b9;margin:0 0 13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}.tile{border:1px solid rgba(215,183,124,.16);background:var(--panel);padding:19px 20px;min-height:116px}.tile .num{font:500 22px 'Playfair Display';color:var(--gold)}.tile h3{font-size:12px;letter-spacing:.4px;margin:9px 0 6px}.tile p{font-size:11px;line-height:1.65;margin:0;color:#aFA1a2}
+.certificate{margin:0 68px 48px;padding:30px;border:1px solid rgba(215,183,124,.34);background:linear-gradient(135deg,rgba(215,183,124,.09),rgba(255,255,255,.015));text-align:center;position:relative}.certificate:before,.certificate:after{content:"✦";position:absolute;color:var(--gold);font-size:16px;top:14px}.certificate:before{left:17px}.certificate:after{right:17px}.cert-kicker{font-size:9px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.certificate h2{font:500 32px 'Playfair Display';margin:15px 0 10px}.certificate p{font-size:12px;line-height:1.8;color:#c8babb;margin:0 auto;max-width:500px}.signature{margin-top:22px;font:italic 19px 'Playfair Display';color:var(--gold)}
+.closing{padding:0 68px 58px}.closing blockquote{margin:0;padding:25px 27px;border-left:2px solid var(--gold);background:rgba(255,255,255,.035);font:500 21px/1.55 'Playfair Display';color:#eee2d6}.closing small{display:block;margin-top:15px;font:9px 'DM Sans';letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.actions{padding:28px 68px 38px;border-top:1px solid rgba(255,255,255,.08);display:flex;gap:12px;flex-wrap:wrap}.btn{border:1px solid rgba(215,183,124,.42);background:linear-gradient(120deg,#c7a66e,#ead4a7,#c7a66e);color:#21151a;padding:15px 20px;text-decoration:none;text-align:center;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;flex:1;min-width:190px;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;color:var(--gold);border-color:rgba(215,183,124,.28)}
+.footer{border-top:1px solid rgba(255,255,255,.07);padding:20px 30px;display:flex;justify-content:space-between;gap:12px;color:#8d7f83;font-size:9px;letter-spacing:1.4px;text-transform:uppercase}.footer span:last-child{color:var(--gold)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#eee0c5;color:#24171c;padding:13px 19px;font-size:12px;box-shadow:0 10px 40px #0008;transition:.3s;z-index:10;text-align:center;width:max-content;max-width:calc(100% - 30px)}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:620px){.wrap{width:min(100% - 20px,880px);padding-top:25px}.topline{padding:18px 17px;font-size:8px;letter-spacing:1.3px}.hero{padding:48px 24px 32px}.hero h1{font-size:clamp(40px,12vw,57px)}.stats{margin:0 24px 38px}.stat{padding:17px 5px}.stat b{font-size:25px}.stat span{font-size:8px;letter-spacing:1px}.section{padding:0 24px 38px}.section h2{font-size:27px}.grid{grid-template-columns:1fr}.certificate{margin:0 24px 38px;padding:27px 18px}.certificate h2{font-size:28px}.closing{padding:0 24px 42px}.closing blockquote{font-size:19px}.actions{padding:24px;flex-direction:column}.btn{width:100%;flex:auto}.footer{padding:17px 15px;font-size:8px;letter-spacing:.8px}}
+@media print{body{background:#fff;color:#111}.bg-glow,.actions,.toast{display:none}.document{box-shadow:none;background:#21151d}}
+</style>
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="wrap">
+  <header class="masthead">
+    <div class="seal">A</div>
+    <div class="brand">The Department of Unreturned Affection</div>
+    <div class="subbrand">Office of Missing Replies &amp; Unresolved Conversations</div>
+  </header>
+
+  <main class="document">
+    <div class="topline"><strong>✦ Official Farewell Notice</strong><span>Prepared for: Ammojaan</span></div>
+
+    <section class="hero">
+      <div class="eyebrow">A ceremonial announcement nobody requested</div>
+      <h1>Ammojaan,<br>some departures are celebrated.<br><em>Yours was inferred.</em></h1>
+      <p class="intro">After an extended period of silence, repeated unanswered messages and a truly exceptional commitment to being unavailable, the Department has decided to formally acknowledge Ammojaan’s departure from the position of Person Who Might Reply Someday.</p>
+      <div class="stamp">Status: Presumed Unavailable</div>
+    </section>
+
+    <div class="stats">
+      <div class="stat"><b>∞</b><span>Unanswered possibilities</span></div>
+      <div class="stat"><b>0</b><span>Formal explanations</span></div>
+      <div class="stat"><b>1</b><span>Very patient department</span></div>
+    </div>
+
+    <section class="section">
+      <div class="section-label">01 / Record of service</div>
+      <h2>A career defined by non-communication.</h2>
+      <p>Your tenure has been marked by a rare ability to leave a conversation suspended in time. While others communicate, clarify or acknowledge, you chose to pioneer a more minimalist approach.</p>
+      <div class="grid">
+        <article class="tile"><div class="num">01</div><h3>Strategic Silence</h3><p>Maintained an impressive presence without the administrative burden of replying.</p></article>
+        <article class="tile"><div class="num">02</div><h3>Expectation Management</h3><p>Reduced expectations through the consistent application of absolutely no updates.</p></article>
+        <article class="tile"><div class="num">03</div><h3>Conversation Preservation</h3><p>Left several discussions exactly where they were. Historic. Untouched. Unresolved.</p></article>
+        <article class="tile"><div class="num">04</div><h3>Innovation in Absence</h3><p>Demonstrated that one can be conspicuously missing while remaining technically reachable.</p></article>
+      </div>
+    </section>
+
+    <section class="certificate" id="certificate">
+      <div class="cert-kicker">The department hereby confers</div>
+      <h2>Ammojaan’s Lifetime Achievement<br>in Not Getting Back to Me</h2>
+      <p>In recognition of outstanding consistency, remarkable endurance and an unwavering dedication to leaving messages on read, unread, or somewhere in the great unknown.</p>
+      <div class="signature">With absolutely no warm regards,</div>
+      <div class="cert-kicker" style="margin-top:7px">The Department</div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">02 / Exit interview</div>
+      <h2>We had questions. Naturally, there were no answers.</h2>
+      <p><strong style="color:#ead4a7">Q:</strong> Do you have any final words for the department?</p>
+      <p><strong style="color:#ead4a7">A:</strong> The record indicates that this question may remain unanswered indefinitely.</p>
+      <p><strong style="color:#ead4a7">Q:</strong> Would you like to thank anyone?</p>
+      <p><strong style="color:#ead4a7">A:</strong> We would like to thank the typing indicator, where applicable, for briefly giving us hope.</p>
+    </section>
+
+    <section class="closing">
+      <blockquote>May your notifications be many, your replies be prompt, and your future conversations happen with someone who doesn't need a government department to announce their absence.</blockquote>
+      <small>Final statement · Issued with theatrical displeasure</small>
+    </section>
+
+    <div class="actions">
+      <button class="btn" onclick="document.getElementById('certificate').scrollIntoView({behavior:'smooth'}); showToast('Your certificate has been ceremonially filed. No appeal will be entertained.');">Review the official proceedings ↗</button>
+      <button class="btn secondary" onclick="window.print()">Print this deeply unnecessary notice</button>
+    </div>
+
+    <footer class="footer"><span>Confidential-ish · For dramatic purposes</span><span>Closure not guaranteed</span></footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+function showToast(message){const t=document.getElementById('toast');t.textContent=message;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),3200)}
+</script>
+</body>
+</html>
